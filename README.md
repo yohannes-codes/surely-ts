@@ -3,7 +3,7 @@
 > **surely-ts** v1.0.0 — A modern, lightweight TypeScript validation library for building expressive, type-safe schemas with zero runtime dependencies.
 
 [![npm](https://img.shields.io/npm/v/surely-ts)](https://www.npmjs.com/package/surely-ts)
-[![license](https://img.shields.io/npm/l/surely-ts)](https://github.com/yohannes-codes/surely/blob/main/LICENSE)
+[![license](https://img.shields.io/npm/l/surely-ts)](https://github.com/yohannes-codes/surely-ts/blob/main/LICENSE)
 [![zero deps](https://img.shields.io/badge/dependencies-0-brightgreen)]()
 
 **Surely** is a lightweight, TypeScript-first validation library.
