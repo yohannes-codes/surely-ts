@@ -1,7 +1,7 @@
-import type { CheckType } from "../../../core/types/check";
-import type { SurelyIssue } from "../../../core/types/issue";
-import { applyBoundary } from "../transforms";
-import type { DateBoundary } from "../types";
+import type { CheckType } from "../../../core/types/check.js";
+import type { SurelyIssue } from "../../../core/types/issue.js";
+import { applyBoundary } from "../transforms.js";
+import type { DateBoundary } from "../types.js";
 
 export const checkBefore: CheckType<Date> = (
   input: Date,

@@ -1,4 +1,4 @@
-import type { StringPatternType } from "./types";
+import type { StringPatternType } from "./types.js";
 
 export const stringPatterns: Record<StringPatternType, RegExp> = {
   email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,

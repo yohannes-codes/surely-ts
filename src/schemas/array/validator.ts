@@ -1,16 +1,16 @@
-import type { ParseOptions } from "../../core/types/parse_options";
-import type { SurelyIssue } from "../../core/types/issue";
-import type { SurelyResult } from "../../core/types/result";
-import { BaseValidator } from "../../core/base";
-import { arrayNormalize } from "./normalize";
-import { compact } from "./transforms";
+import type { ParseOptions } from "../../core/types/parse_options.js";
+import type { SurelyIssue } from "../../core/types/issue.js";
+import type { SurelyResult } from "../../core/types/result.js";
+import { BaseValidator } from "../../core/base.js";
+import { arrayNormalize } from "./normalize.js";
+import { compact } from "./transforms.js";
 import {
   checkMinLength,
   checkMaxLength,
   checkLength,
   checkDistinct,
-} from "./checks";
-import { utils } from "../../utils/utils";
+} from "./checks/index.js";
+import { utils } from "../../utils/utils.js";
 
 type InferArray<T extends BaseValidator<any>> =
   T extends BaseValidator<infer U> ? U[] : never;

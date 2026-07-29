@@ -2,21 +2,21 @@ export {
   BaseValidator,
   OptionalValidator,
   NullableValidator,
-} from "./core/base";
-export { BooleanValidator } from "./schemas/boolean";
-export { NumberValidator } from "./schemas/number";
-export { StringValidator } from "./schemas/string";
-export { DateValidator } from "./schemas/date";
-export { EnumValidator } from "./schemas/enum";
-export { NativeEnumValidator } from "./schemas/native_enum";
-export { ArrayValidator } from "./schemas/array";
-export { TupleValidator } from "./schemas/tuple";
-export { UnionValidator } from "./schemas/union";
-export { ObjectValidator } from "./schemas/object";
+} from "./core/base.js";
+export { BooleanValidator } from "./schemas/boolean/index.js";
+export { NumberValidator } from "./schemas/number/index.js";
+export { StringValidator } from "./schemas/string/index.js";
+export { DateValidator } from "./schemas/date/index.js";
+export { EnumValidator } from "./schemas/enum/index.js";
+export { NativeEnumValidator } from "./schemas/native_enum/index.js";
+export { ArrayValidator } from "./schemas/array/index.js";
+export { TupleValidator } from "./schemas/tuple/index.js";
+export { UnionValidator } from "./schemas/union/index.js";
+export { ObjectValidator } from "./schemas/object/index.js";
 
-export type { SurelyResult } from "./core/types/result";
-export type { SurelyIssue } from "./core/types/issue";
-export type { StringPatternType } from "./schemas/string/types";
+export type { SurelyResult } from "./core/types/result.js";
+export type { SurelyIssue } from "./core/types/issue.js";
+export type { StringPatternType } from "./schemas/string/types.js";
 export type {
   DateOffset,
   DateBoundaryMode,
@@ -30,7 +30,7 @@ export type {
   HourValue,
   MinuteValue,
   SecondValue,
-} from "./schemas/date";
+} from "./schemas/date/index.js";
 export type {
   ObjectShape,
   ObjectOutput,
@@ -42,19 +42,19 @@ export type {
   MergeShape,
   OutputOf,
   Simplify,
-} from "./schemas/object";
+} from "./schemas/object/index.js";
 
-import { BaseValidator } from "./core/base";
-import { BooleanValidator } from "./schemas/boolean";
-import { NumberValidator } from "./schemas/number";
-import { StringValidator } from "./schemas/string";
-import { DateValidator } from "./schemas/date";
-import { EnumValidator } from "./schemas/enum";
-import { NativeEnumValidator } from "./schemas/native_enum";
-import { ArrayValidator } from "./schemas/array";
-import { TupleValidator } from "./schemas/tuple";
-import { UnionValidator } from "./schemas/union";
-import { ObjectValidator } from "./schemas/object";
+import { BaseValidator } from "./core/base.js";
+import { BooleanValidator } from "./schemas/boolean/index.js";
+import { NumberValidator } from "./schemas/number/index.js";
+import { StringValidator } from "./schemas/string/index.js";
+import { DateValidator } from "./schemas/date/index.js";
+import { EnumValidator } from "./schemas/enum/index.js";
+import { NativeEnumValidator } from "./schemas/native_enum/index.js";
+import { ArrayValidator } from "./schemas/array/index.js";
+import { TupleValidator } from "./schemas/tuple/index.js";
+import { UnionValidator } from "./schemas/union/index.js";
+import { ObjectValidator } from "./schemas/object/index.js";
 
 export const surely = {
   boolean: () => new BooleanValidator(),

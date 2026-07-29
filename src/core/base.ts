@@ -1,11 +1,11 @@
-import type { SurelyResult } from "./types/result";
-import type { SurelyIssue } from "./types/issue";
-import type { ParseOptions } from "./types/parse_options";
-import type { LayerType } from "./types/layer";
-import type { BulkParseOptions } from "./types/bulk_parse_options";
-import { utils } from "../utils/utils";
-import { defaultParseOptions } from "../utils/default_parse_options";
-import { defaultBulkParseOptions } from "../utils/default_bulk_parse_options";
+import type { SurelyResult } from "./types/result.js";
+import type { SurelyIssue } from "./types/issue.js";
+import type { ParseOptions } from "./types/parse_options.js";
+import type { LayerType } from "./types/layer.js";
+import type { BulkParseOptions } from "./types/bulk_parse_options.js";
+import { utils } from "../utils/utils.js";
+import { defaultParseOptions } from "../utils/default_parse_options.js";
+import { defaultBulkParseOptions } from "../utils/default_bulk_parse_options.js";
 
 export abstract class BaseValidator<T> {
   abstract _type: T;

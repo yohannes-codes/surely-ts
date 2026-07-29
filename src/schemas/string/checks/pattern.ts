@@ -1,7 +1,7 @@
-import type { CheckType } from "../../../core/types/check";
-import type { SurelyIssue } from "../../../core/types/issue";
-import type { StringPatternType } from "../types";
-import { stringPatterns } from "../regexp";
+import type { CheckType } from "../../../core/types/check.js";
+import type { SurelyIssue } from "../../../core/types/issue.js";
+import type { StringPatternType } from "../types.js";
+import { stringPatterns } from "../regexp.js";
 
 export const checkPattern: CheckType<string> = (
   input: string,

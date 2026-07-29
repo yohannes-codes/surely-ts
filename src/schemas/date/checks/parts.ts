@@ -1,12 +1,12 @@
-import type { CheckType } from "../../../core/types/check";
-import type { SurelyIssue } from "../../../core/types/issue";
+import type { CheckType } from "../../../core/types/check.js";
+import type { SurelyIssue } from "../../../core/types/issue.js";
 import {
   dayOfWeekInputToActualValue,
   dayOfWeekActualValueToName,
   monthActualValueToName,
   monthInputToActualValue,
-} from "../date_parts_mapper";
-import type { DateParts, DayOfWeekValue, MonthValue } from "../types";
+} from "../date_parts_mapper.js";
+import type { DateParts, DayOfWeekValue, MonthValue } from "../types.js";
 
 type Mismatch = {
   part: keyof DateParts;

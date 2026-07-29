@@ -1,9 +1,9 @@
-import type { ParseOptions } from "../../core/types/parse_options";
-import type { SurelyIssue } from "../../core/types/issue";
-import type { SurelyResult } from "../../core/types/result";
-import { BaseValidator } from "../../core/base";
-import { stringNormalize } from "./normalize";
-import { casing, prefix, replace, suffix, trim } from "./transforms";
+import type { ParseOptions } from "../../core/types/parse_options.js";
+import type { SurelyIssue } from "../../core/types/issue.js";
+import type { SurelyResult } from "../../core/types/result.js";
+import { BaseValidator } from "../../core/base.js";
+import { stringNormalize } from "./normalize.js";
+import { casing, prefix, replace, suffix, trim } from "./transforms.js";
 import {
   checkMinLength,
   checkMaxLength,
@@ -14,9 +14,9 @@ import {
   checkStartsWith,
   checkEndsWith,
   checkPattern,
-} from "./checks";
-import type { StringPatternType } from "./types";
-import { utils } from "../../utils/utils";
+} from "./checks/index.js";
+import type { StringPatternType } from "./types.js";
+import { utils } from "../../utils/utils.js";
 
 export class StringValidator extends BaseValidator<string> {
   _type!: string;

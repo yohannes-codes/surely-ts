@@ -1,6 +1,6 @@
-import type { ParseOptions } from "../../core/types/parse_options";
-import type { SurelyResult } from "../../core/types/result";
-import { BaseValidator } from "../../core/base";
+import type { ParseOptions } from "../../core/types/parse_options.js";
+import type { SurelyResult } from "../../core/types/result.js";
+import { BaseValidator } from "../../core/base.js";
 
 import {
   cloneSchema,
@@ -10,7 +10,7 @@ import {
   makePartialShape,
   makePickShape,
   makeRequiredShape,
-} from "./shape";
+} from "./shape.js";
 import type {
   ExtendShape,
   MergeShape,
@@ -20,9 +20,9 @@ import type {
   PartialShape,
   PickShape,
   RequiredShape,
-} from "./types";
-import { utils } from "../../utils/utils";
-import { SurelyIssue } from "../../core/types/issue";
+} from "./types.js";
+import { utils } from "../../utils/utils.js";
+import { SurelyIssue } from "../../core/types/issue.js";
 
 export class ObjectValidator<T extends ObjectShape> extends BaseValidator<
   ObjectOutput<T>

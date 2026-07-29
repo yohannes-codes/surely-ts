@@ -1,5 +1,5 @@
-import type { TransformType } from "../../core/types/transform";
-import type { DateBoundaryMode, DateOffset } from "./types";
+import type { TransformType } from "../../core/types/transform.js";
+import type { DateBoundaryMode, DateOffset } from "./types.js";
 
 export const shift: TransformType<Date> = (
   input: Date,

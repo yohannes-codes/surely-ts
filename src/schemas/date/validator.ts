@@ -1,10 +1,15 @@
-import type { ParseOptions } from "../../core/types/parse_options";
-import type { SurelyIssue } from "../../core/types/issue";
-import type { SurelyResult } from "../../core/types/result";
-import { BaseValidator } from "../../core/base";
-import { dateNormalize } from "./normalize";
-import { applyBoundary, shift } from "./transforms";
-import { checkBefore, checkAfter, checkNotEqualTo, checkParts } from "./checks";
+import type { ParseOptions } from "../../core/types/parse_options.js";
+import type { SurelyIssue } from "../../core/types/issue.js";
+import type { SurelyResult } from "../../core/types/result.js";
+import { BaseValidator } from "../../core/base.js";
+import { dateNormalize } from "./normalize.js";
+import { applyBoundary, shift } from "./transforms.js";
+import {
+  checkBefore,
+  checkAfter,
+  checkNotEqualTo,
+  checkParts,
+} from "./checks/index.js";
 import type {
   DateOffset,
   DateBoundaryMode,
@@ -18,8 +23,8 @@ import type {
   HourValue,
   MinuteValue,
   SecondValue,
-} from "./types";
-import { utils } from "../../utils/utils";
+} from "./types.js";
+import { utils } from "../../utils/utils.js";
 
 export class DateValidator extends BaseValidator<Date> {
   _type!: Date;

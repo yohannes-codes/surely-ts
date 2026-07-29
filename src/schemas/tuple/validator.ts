@@ -1,9 +1,9 @@
-import type { ParseOptions } from "../../core/types/parse_options";
-import type { SurelyIssue } from "../../core/types/issue";
-import type { SurelyResult } from "../../core/types/result";
-import { BaseValidator } from "../../core/base";
-import { tupleNormalize } from "./normalize";
-import { utils } from "../../utils/utils";
+import type { ParseOptions } from "../../core/types/parse_options.js";
+import type { SurelyIssue } from "../../core/types/issue.js";
+import type { SurelyResult } from "../../core/types/result.js";
+import { BaseValidator } from "../../core/base.js";
+import { tupleNormalize } from "./normalize.js";
+import { utils } from "../../utils/utils.js";
 
 type InferValidator<V> = V extends BaseValidator<infer U> ? U : never;
 

@@ -1,11 +1,11 @@
-import type { ParseOptions } from "../../core/types/parse_options";
-import type { SurelyIssue } from "../../core/types/issue";
-import type { SurelyResult } from "../../core/types/result";
-import { BaseValidator } from "../../core/base";
-import { booleanNormalize } from "./normalize";
-import { checkValue } from "./checks";
-import { toggle } from "./transforms";
-import { utils } from "../../utils/utils";
+import type { ParseOptions } from "../../core/types/parse_options.js";
+import type { SurelyIssue } from "../../core/types/issue.js";
+import type { SurelyResult } from "../../core/types/result.js";
+import { BaseValidator } from "../../core/base.js";
+import { booleanNormalize } from "./normalize.js";
+import { checkValue } from "./checks/index.js";
+import { toggle } from "./transforms.js";
+import { utils } from "../../utils/utils.js";
 
 export class BooleanValidator extends BaseValidator<boolean> {
   _type!: boolean;

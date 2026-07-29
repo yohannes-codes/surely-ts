@@ -1,4 +1,4 @@
-import type { TransformType } from "../../core/types/transform";
+import type { TransformType } from "../../core/types/transform.js";
 
 export const trim: TransformType<string> = (input: string): string => {
   return input.trim();

@@ -3,7 +3,7 @@ import type {
   DayOfWeekName,
   MonthInput,
   MonthName,
-} from "./types";
+} from "./types.js";
 
 type IsoDayOfWeek = 1 | 2 | 3 | 4 | 5 | 6 | 7;
 type MonthValue = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;

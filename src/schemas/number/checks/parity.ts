@@ -1,5 +1,5 @@
-import type { CheckType } from "../../../core/types/check";
-import type { SurelyIssue } from "../../../core/types/issue";
+import type { CheckType } from "../../../core/types/check.js";
+import type { SurelyIssue } from "../../../core/types/issue.js";
 
 const isEven: CheckType<number> = (
   input: number,

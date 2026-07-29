@@ -1,5 +1,5 @@
-import type { CheckType } from "../../../core/types/check";
-import type { SurelyIssue } from "../../../core/types/issue";
+import type { CheckType } from "../../../core/types/check.js";
+import type { SurelyIssue } from "../../../core/types/issue.js";
 
 const isInteger = (input: number, path: string): SurelyIssue | null => {
   return Number.isFinite(input) && Number.isInteger(input)

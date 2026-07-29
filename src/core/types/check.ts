@@ -1,4 +1,4 @@
-import type { SurelyIssue } from "./issue";
+import type { SurelyIssue } from "./issue.js";
 
 export type CheckType<T> = (
   value: T,

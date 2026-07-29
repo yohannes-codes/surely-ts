@@ -3,7 +3,7 @@ import type {
   NullableValidator,
   OptionalAndNullableValidator,
   OptionalValidator,
-} from "../../core/base";
+} from "../../core/base.js";
 
 export type ObjectShape = Record<string, BaseValidator<any>>;
 

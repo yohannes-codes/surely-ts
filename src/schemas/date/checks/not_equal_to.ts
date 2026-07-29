@@ -1,7 +1,7 @@
-import type { CheckType } from "../../../core/types/check";
-import type { SurelyIssue } from "../../../core/types/issue";
-import { applyBoundary } from "../transforms";
-import { DateBoundaryMode } from "../types";
+import type { CheckType } from "../../../core/types/check.js";
+import type { SurelyIssue } from "../../../core/types/issue.js";
+import { applyBoundary } from "../transforms.js";
+import { DateBoundaryMode } from "../types.js";
 
 export const checkNotEqualTo: CheckType<Date> = (
   input: Date,

@@ -1,4 +1,4 @@
-import { SurelyIssue } from "../core/types/issue";
+import { SurelyIssue } from "../core/types/issue.js";
 
 function isObject(value: any): value is Record<string, any> {
   return (

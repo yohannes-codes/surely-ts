@@ -2,7 +2,7 @@ import {
   NullableValidator,
   OptionalAndNullableValidator,
   OptionalValidator,
-} from "../../core/base";
+} from "../../core/base.js";
 import type {
   ExtendShape,
   MergeShape,
@@ -11,7 +11,7 @@ import type {
   PartialShape,
   PickShape,
   RequiredShape,
-} from "./types";
+} from "./types.js";
 
 export function makePartialShape<T extends ObjectShape>(
   schema: T,

@@ -1,5 +1,5 @@
-import type { SurelyIssue } from "../../core/types/issue";
-import type { NormalizeType } from "../../core/types/normalize";
+import type { SurelyIssue } from "../../core/types/issue.js";
+import type { NormalizeType } from "../../core/types/normalize.js";
 
 export const arrayNormalize: NormalizeType<any[]> = (
   input: any,
