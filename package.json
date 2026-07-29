@@ -1,6 +1,6 @@
 {
   "name": "surely-ts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Surely — a modern, lightweight TypeScript validation library for building expressive, type-safe schemas with zero runtime dependencies.",
   "main": "./dist/index.js",
