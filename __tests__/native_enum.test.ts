@@ -1,4 +1,5 @@
-import { NativeEnumValidator } from "../src/schemas/native_enum/validator";
+import { describe, expect, it } from "@jest/globals";
+import { NativeEnumValidator } from "../src/schemas/native_enum/validator.js";
 
 describe("NativeEnumValidator", () => {
   // +----------------------------------+

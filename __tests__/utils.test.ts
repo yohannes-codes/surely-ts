@@ -1,4 +1,5 @@
-import { utils } from "../src/utils/utils";
+import { describe, expect, it } from "@jest/globals";
+import { utils } from "../src/utils/utils.js";
 
 describe("utils", () => {
   // +-----------+

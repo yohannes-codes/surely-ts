@@ -1,7 +1,8 @@
-import { ObjectValidator } from "../src/schemas/object/validator";
-import { StringValidator } from "../src/schemas/string/validator";
-import { NumberValidator } from "../src/schemas/number/validator";
-import { BooleanValidator } from "../src/schemas/boolean/validator";
+import { describe, expect, it } from "@jest/globals";
+import { ObjectValidator } from "../src/schemas/object/validator.js";
+import { StringValidator } from "../src/schemas/string/validator.js";
+import { NumberValidator } from "../src/schemas/number/validator.js";
+import { BooleanValidator } from "../src/schemas/boolean/validator.js";
 
 describe("ObjectValidator", () => {
   // +-------------------+

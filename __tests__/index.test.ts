@@ -1,14 +1,15 @@
-import { surely } from "../src/index";
-import { BooleanValidator } from "../src/schemas/boolean/validator";
-import { NumberValidator } from "../src/schemas/number/validator";
-import { StringValidator } from "../src/schemas/string/validator";
-import { DateValidator } from "../src/schemas/date/validator";
-import { EnumValidator } from "../src/schemas/enum/validator";
-import { NativeEnumValidator } from "../src/schemas/native_enum/validator";
-import { ArrayValidator } from "../src/schemas/array/validator";
-import { TupleValidator } from "../src/schemas/tuple/validator";
-import { UnionValidator } from "../src/schemas/union/validator";
-import { ObjectValidator } from "../src/schemas/object/validator";
+import { describe, expect, it } from "@jest/globals";
+import { surely } from "../src/index.js";
+import { BooleanValidator } from "../src/schemas/boolean/validator.js";
+import { NumberValidator } from "../src/schemas/number/validator.js";
+import { StringValidator } from "../src/schemas/string/validator.js";
+import { DateValidator } from "../src/schemas/date/validator.js";
+import { EnumValidator } from "../src/schemas/enum/validator.js";
+import { NativeEnumValidator } from "../src/schemas/native_enum/validator.js";
+import { ArrayValidator } from "../src/schemas/array/validator.js";
+import { TupleValidator } from "../src/schemas/tuple/validator.js";
+import { UnionValidator } from "../src/schemas/union/validator.js";
+import { ObjectValidator } from "../src/schemas/object/validator.js";
 
 describe("surely namespace (index.ts)", () => {
   it("boolean() returns BooleanValidator", () => {

@@ -1,4 +1,5 @@
-import { EnumValidator } from "../src/schemas/enum/validator";
+import { describe, expect, it } from "@jest/globals";
+import { EnumValidator } from "../src/schemas/enum/validator.js";
 
 describe("EnumValidator", () => {
   // +-------------------+

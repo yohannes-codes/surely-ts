@@ -1,4 +1,5 @@
-import { BooleanValidator } from "../src/schemas/boolean/validator";
+import { describe, expect, it } from "@jest/globals";
+import { BooleanValidator } from "../src/schemas/boolean/validator.js";
 
 describe("BooleanValidator", () => {
   // +-----------+

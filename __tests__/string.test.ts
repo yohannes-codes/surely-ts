@@ -1,4 +1,5 @@
-import { StringValidator } from "../src/schemas/string/validator";
+import { describe, expect, it } from "@jest/globals";
+import { StringValidator } from "../src/schemas/string/validator.js";
 
 describe("StringValidator", () => {
   // +-----------+

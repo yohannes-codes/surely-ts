@@ -1,4 +1,5 @@
-import { NumberValidator } from "../src/schemas/number/validator";
+import { describe, expect, it } from "@jest/globals";
+import { NumberValidator } from "../src/schemas/number/validator.js";
 
 describe("NumberValidator", () => {
   // +-----------+

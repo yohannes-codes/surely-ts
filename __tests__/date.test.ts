@@ -1,4 +1,5 @@
-import { DateValidator } from "../src/schemas/date/validator";
+import { describe, expect, it } from "@jest/globals";
+import { DateValidator } from "../src/schemas/date/validator.js";
 
 describe("DateValidator", () => {
   // +-----------+
